@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </radialGradient>
+    <linearGradient id="crown" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2d6a4f"/>
+      <stop offset="55%" stop-color="#1b4332"/>
+      <stop offset="100%" stop-color="#133024"/>
+    </linearGradient>
+    <linearGradient id="brim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#245740"/>
+      <stop offset="100%" stop-color="#122e22"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#0f172a" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="305" cy="435" rx="185" ry="24" fill="#cbd5e1" opacity="0.5"/>
+  <g filter="url(#shadow)">
+    <!-- Cap Crown -->
+    <path d="M135 335 C135 205 215 150 312 150 C408 150 455 215 452 325 C405 305 235 305 135 335 Z" fill="url(#crown)"/>
+    <!-- Panel Seams -->
+    <path d="M312 150 C295 210 292 265 292 315" fill="none" stroke="#3c8465" stroke-width="2" opacity="0.55"/>
+    <path d="M312 150 C365 200 390 255 395 310" fill="none" stroke="#3c8465" stroke-width="2" opacity="0.45"/>
+    <path d="M312 150 C230 198 190 258 182 325" fill="none" stroke="#3c8465" stroke-width="2" opacity="0.45"/>
+    <!-- Top Button -->
+    <ellipse cx="312" cy="148" rx="12" ry="6" fill="#255942"/>
+    <!-- Curved Visor / Brim -->
+    <path d="M135 332 C175 300 285 285 375 300 C465 315 510 358 492 382 C475 405 375 385 280 375 C195 365 142 355 135 332 Z" fill="url(#brim)" stroke="#0f261c" stroke-width="2"/>
+    <!-- Visor Stitching Arcs -->
+    <path d="M168 338 C235 316 355 314 475 362" fill="none" stroke="#449170" stroke-width="1.5" opacity="0.6"/>
+    <path d="M180 348 C245 328 360 326 468 372" fill="none" stroke="#449170" stroke-width="1.5" opacity="0.5"/>
+    <!-- Minimalist Embroidered Mark -->
+    <rect x="236" y="242" width="22" height="22" rx="6" fill="#d1fae5" opacity="0.9"/>
+    <path d="M242 253 L246 257 L253 249" fill="none" stroke="#065f46" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

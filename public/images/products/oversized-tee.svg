@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </radialGradient>
+    <linearGradient id="tee" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#374151"/>
+      <stop offset="55%" stop-color="#1f2937"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#0f172a" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="498" rx="150" ry="20" fill="#cbd5e1" opacity="0.5"/>
+  <g filter="url(#shadow)">
+    <!-- Boxy Dropped Sleeves + Torso -->
+    <path d="M242 122 Q300 144 358 122 L422 146 L508 232 L456 292 L416 254 L416 472 L184 472 L184 254 L144 292 L92 232 L178 146 Z" fill="url(#tee)" stroke="#111827" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Inner Neck -->
+    <path d="M246 122 Q300 165 354 122 Q300 138 246 122 Z" fill="#0f172a"/>
+    <!-- Thick Ribbed Crew Collar -->
+    <path d="M238 122 Q300 176 362 122 L354 115 Q300 162 246 115 Z" fill="#334155" stroke="#475569" stroke-width="1"/>
+    <!-- Shoulder & Sleeve Seam Lines -->
+    <line x1="178" y1="146" x2="184" y2="254" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.6"/>
+    <line x1="422" y1="146" x2="416" y2="254" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.6"/>
+    <!-- Bottom Hem Double Stitch -->
+    <line x1="186" y1="458" x2="414" y2="458" stroke="#475569" stroke-width="1.5" opacity="0.5"/>
+    <!-- Subtle Heavyweight Drape Highlight -->
+    <path d="M230 220 Q242 330 225 445" fill="none" stroke="#4b5563" stroke-width="3" opacity="0.35"/>
+    <path d="M368 235 Q355 340 374 445" fill="none" stroke="#4b5563" stroke-width="3" opacity="0.3"/>
+  </g>
+</svg>

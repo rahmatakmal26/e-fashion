@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </radialGradient>
+    <linearGradient id="denim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#274068"/>
+      <stop offset="55%" stop-color="#1e3254"/>
+      <stop offset="100%" stop-color="#15233c"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#0f172a" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="522" rx="130" ry="18" fill="#cbd5e1" opacity="0.5"/>
+  <g filter="url(#shadow)">
+    <!-- Waistband & Legs -->
+    <path d="M204 86 L396 86 L408 165 L428 504 L322 504 L300 264 L278 504 L172 504 L192 165 Z" fill="url(#denim)" stroke="#111d33" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Waistband Detail -->
+    <path d="M204 86 L396 86 L399 116 L201 116 Z" fill="#1b2d4c" stroke="#d97706" stroke-width="1.2" opacity="0.9"/>
+    <!-- Belt Loops -->
+    <rect x="224" y="84" width="10" height="34" rx="2" fill="#274068" stroke="#d97706" stroke-width="1"/>
+    <rect x="295" y="84" width="10" height="34" rx="2" fill="#274068" stroke="#d97706" stroke-width="1"/>
+    <rect x="366" y="84" width="10" height="34" rx="2" fill="#274068" stroke="#d97706" stroke-width="1"/>
+    <!-- Copper Top Button -->
+    <circle cx="300" cy="101" r="6" fill="#d97706" stroke="#fde68a" stroke-width="1"/>
+    <!-- Fly Stitching -->
+    <path d="M300 116 L300 198 Q300 214 282 218" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="4 3"/>
+    <!-- Front Pockets & Coin Pocket -->
+    <path d="M201 128 Q232 162 248 116" fill="none" stroke="#d97706" stroke-width="2"/>
+    <path d="M399 128 Q368 162 352 116" fill="none" stroke="#d97706" stroke-width="2"/>
+    <rect x="358" y="130" width="24" height="22" rx="3" fill="none" stroke="#d97706" stroke-width="1.5"/>
+    <!-- Whiskers & Fade -->
+    <path d="M205 182 Q245 190 268 178" fill="none" stroke="#3b5b8c" stroke-width="2" opacity="0.5"/>
+    <path d="M395 182 Q355 190 332 178" fill="none" stroke="#3b5b8c" stroke-width="2" opacity="0.5"/>
+    <!-- Selvedge Cuffed Hems -->
+    <rect x="172" y="484" width="106" height="22" rx="2" fill="#243c63" stroke="#d97706" stroke-width="1.2"/>
+    <rect x="322" y="484" width="106" height="22" rx="2" fill="#243c63" stroke="#d97706" stroke-width="1.2"/>
+    <line x1="178" y1="484" x2="178" y2="506" stroke="#ef4444" stroke-width="2.5"/>
+    <line x1="422" y1="484" x2="422" y2="506" stroke="#ef4444" stroke-width="2.5"/>
+  </g>
+</svg>

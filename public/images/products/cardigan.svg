@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </radialGradient>
+    <linearGradient id="knit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ede4d6"/>
+      <stop offset="50%" stop-color="#dfd3c0"/>
+      <stop offset="100%" stop-color="#cbbba2"/>
+    </linearGradient>
+    <linearGradient id="knitDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c2b197"/>
+      <stop offset="100%" stop-color="#a89477"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="505" rx="145" ry="20" fill="#cbd5e1" opacity="0.45"/>
+  <g filter="url(#shadow)">
+    <!-- Left Sleeve -->
+    <path d="M210 142 L115 245 L95 415 L145 426 L178 275 L215 235 Z" fill="url(#knit)" stroke="#c5b49b" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Right Sleeve -->
+    <path d="M390 142 L485 245 L505 415 L455 426 L422 275 L385 235 Z" fill="url(#knit)" stroke="#c5b49b" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Ribbed Cuffs -->
+    <path d="M95 405 L146 416 L142 434 L91 423 Z" fill="url(#knitDark)"/>
+    <path d="M505 405 L454 416 L458 434 L509 423 Z" fill="url(#knitDark)"/>
+    <!-- Inner Neck Back -->
+    <path d="M248 112 Q300 132 352 112 L345 148 Q300 158 255 148 Z" fill="#9c876c"/>
+    <!-- Main Body Left & Right Panels -->
+    <path d="M248 112 L210 142 L188 265 L182 470 L296 470 L296 235 Z" fill="url(#knit)" stroke="#c5b49b" stroke-width="2"/>
+    <path d="M352 112 L390 142 L412 265 L418 470 L304 470 L304 235 Z" fill="url(#knit)" stroke="#c5b49b" stroke-width="2"/>
+    <!-- V-neck Placket Trim -->
+    <path d="M248 112 L296 235 L296 470 L282 470 L282 238 L236 122 Z" fill="#d5c6af" stroke="#bba98f" stroke-width="1.5"/>
+    <path d="M352 112 L304 235 L304 470 L318 470 L318 238 L364 122 Z" fill="#d5c6af" stroke="#bba98f" stroke-width="1.5"/>
+    <!-- Bottom Ribbed Hem -->
+    <rect x="182" y="452" width="236" height="22" rx="4" fill="url(#knitDark)"/>
+    <!-- Patch Pockets -->
+    <rect x="200" y="348" width="64" height="72" rx="6" fill="#d7c9b4" stroke="#b9a68b" stroke-width="1.5"/>
+    <rect x="336" y="348" width="64" height="72" rx="6" fill="#d7c9b4" stroke="#b9a68b" stroke-width="1.5"/>
+    <!-- Horn Buttons -->
+    <circle cx="300" cy="252" r="7" fill="#5c4738"/>
+    <circle cx="300" cy="306" r="7" fill="#5c4738"/>
+    <circle cx="300" cy="360" r="7" fill="#5c4738"/>
+    <circle cx="300" cy="414" r="7" fill="#5c4738"/>
+    <!-- Knit Vertical Texture Lines -->
+    <g stroke="#b8a58b" stroke-width="1" opacity="0.35">
+      <line x1="220" y1="165" x2="215" y2="340"/>
+      <line x1="242" y1="165" x2="238" y2="340"/>
+      <line x1="358" y1="165" x2="362" y2="340"/>
+      <line x1="380" y1="165" x2="385" y2="340"/>
+    </g>
+  </g>
+</svg>

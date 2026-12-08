@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </radialGradient>
+    <linearGradient id="chino" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dfd2bc"/>
+      <stop offset="60%" stop-color="#cbbba0"/>
+      <stop offset="100%" stop-color="#b5a385"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#0f172a" flood-opacity="0.13"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="518" rx="125" ry="18" fill="#cbd5e1" opacity="0.5"/>
+  <g filter="url(#shadow)">
+    <!-- Tailored Tapered Silhouette -->
+    <path d="M206 90 L394 90 L404 170 L396 496 L316 496 L300 260 L284 496 L204 496 L196 170 Z" fill="url(#chino)" stroke="#a89578" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Waistband -->
+    <rect x="206" y="90" width="188" height="28" fill="#c3b194" stroke="#a89578" stroke-width="1.5"/>
+    <!-- Belt Loops -->
+    <rect x="228" y="88" width="9" height="32" rx="2" fill="#d5c6ae"/>
+    <rect x="296" y="88" width="9" height="32" rx="2" fill="#d5c6ae"/>
+    <rect x="364" y="88" width="9" height="32" rx="2" fill="#d5c6ae"/>
+    <!-- Button & Fly -->
+    <circle cx="300" cy="104" r="5" fill="#6b5842"/>
+    <path d="M300 118 L300 198 Q300 210 288 214" fill="none" stroke="#9b876a" stroke-width="1.8"/>
+    <!-- Tailored Pleats -->
+    <line x1="252" y1="118" x2="245" y2="480" stroke="#a69376" stroke-width="2" opacity="0.55"/>
+    <line x1="348" y1="118" x2="355" y2="480" stroke="#a69376" stroke-width="2" opacity="0.55"/>
+    <!-- Slant Side Pockets -->
+    <line x1="204" y1="126" x2="228" y2="188" stroke="#9b876a" stroke-width="2"/>
+    <line x1="396" y1="126" x2="372" y2="188" stroke="#9b876a" stroke-width="2"/>
+    <!-- Ankle Hem Stitch -->
+    <line x1="205" y1="482" x2="284" y2="482" stroke="#9b876a" stroke-width="1.5"/>
+    <line x1="316" y1="482" x2="395" y2="482" stroke="#9b876a" stroke-width="1.5"/>
+  </g>
+</svg>
