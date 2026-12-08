@@ -1,11 +1,23 @@
 import { Package } from 'lucide-react'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 
 interface ProductImageProps {
   src: string
   alt: string
   className?: string
   bgTint?: string
+}
+
+function resolveAssetUrl(src: string): string {
+  if (!src) return ''
+  if (/^(https?:|data:|blob:|\/\/)/i.test(src)) return src
+
+  const rawBase = import.meta.env.BASE_URL || '/'
+  const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`
+
+  if (base !== '/' && src.startsWith(base)) return src
+
+  return `${base}${src.replace(/^\/+/, '')}`
 }
 
 export default function ProductImage({
@@ -15,8 +27,13 @@ export default function ProductImage({
   bgTint,
 }: ProductImageProps) {
   const [hasError, setHasError] = useState(false)
+  const resolvedSrc = resolveAssetUrl(src)
 
-  if (hasError || !src) {
+  useEffect(() => {
+    setHasError(false)
+  }, [resolvedSrc])
+
+  if (hasError || !resolvedSrc) {
     return (
       <div
         className={`flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-slate-100 to-emerald-50 text-slate-400 ${className}`}
@@ -35,7 +52,7 @@ export default function ProductImage({
       style={bgTint ? { backgroundColor: bgTint } : undefined}
     >
       <img
-        src={src}
+        src={resolvedSrc}
         alt={alt}
         loading="lazy"
         onError={() => setHasError(true)}
