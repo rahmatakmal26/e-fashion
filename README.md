@@ -62,7 +62,7 @@ Daftar semua produk, dilengkapi:
 
 ### 6. Checkout — `/checkout`
 - **Alamat pengiriman**: pilih alamat tersimpan atau tambah alamat baru.
-- **Kurir**: Reguler (JNE/J&T), Express (SiCepat), Same Day (GoSend/Grab).
+- **Kurir**: J&T Express, JNE Reguler, J&T Cargo, dan SPX Express.
 - **Asuransi pengiriman** (opsional).
 - **Metode pembayaran**: Virtual Account (BCA, Mandiri, BNI, BRI), QRIS, GoPay, OVO, DANA, COD.
   COD hanya bisa untuk total maksimal Rp2.000.000.

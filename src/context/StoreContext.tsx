@@ -114,8 +114,8 @@ const INITIAL_ORDERS: Order[] = [
     shipping: SHIPPING_OPTIONS[1],
     paymentMethod: PAYMENT_METHODS[0],
     subtotal: 679000,
-    shippingCost: 32000,
-    shippingDiscount: 32000,
+    shippingCost: 19000,
+    shippingDiscount: 19000,
     insuranceCost: 3500,
     voucherCode: 'LOKAMART15',
     voucherDiscount: 101850,
@@ -124,7 +124,7 @@ const INITIAL_ORDERS: Order[] = [
     trackingSteps: [
       { title: 'Pesanan dibuat & pembayaran terverifikasi', time: '05 Des 2026, 14:25', completed: true },
       { title: 'Penjual mengemas pesanan', time: '05 Des 2026, 17:10', completed: true },
-      { title: 'Paket diserahkan ke kurir SiCepat BEST', time: '06 Des 2026, 09:40', completed: true },
+      { title: 'Paket diserahkan ke kurir JNE', time: '06 Des 2026, 09:40', completed: true },
       { title: 'Dalam perjalanan menuju alamat tujuan', time: '07 Des 2026, 08:15', completed: true },
       { title: 'Pesanan diterima pembeli', time: 'Menunggu konfirmasi', completed: false },
     ],
@@ -159,7 +159,7 @@ const INITIAL_ORDERS: Order[] = [
     trackingSteps: [
       { title: 'Pesanan dibuat & pembayaran terverifikasi', time: '28 Nov 2026, 10:06', completed: true },
       { title: 'Penjual mengemas pesanan', time: '28 Nov 2026, 13:20', completed: true },
-      { title: 'Paket dikirim oleh JNE Reguler', time: '28 Nov 2026, 18:45', completed: true },
+      { title: 'Paket dikirim oleh J&T Express', time: '28 Nov 2026, 18:45', completed: true },
       { title: 'Paket tiba di Jakarta Pusat', time: '30 Nov 2026, 11:12', completed: true },
       { title: 'Pesanan selesai & diterima Budi Santoso', time: '30 Nov 2026, 14:00', completed: true },
     ],

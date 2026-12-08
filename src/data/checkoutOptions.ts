@@ -2,25 +2,32 @@ import { PaymentMethod, ShippingOption } from '../types'
 
 export const SHIPPING_OPTIONS: ShippingOption[] = [
   {
-    id: 'reguler',
-    name: 'Reguler (JNE / J&T)',
-    courier: 'JNE / J&T Express',
-    eta: 'Estimasi tiba 2–4 hari kerja',
+    id: 'jnt',
+    name: 'J&T Express',
+    courier: 'J&T Express',
+    eta: 'Estimasi tiba 2–3 hari kerja',
     price: 18000,
   },
   {
-    id: 'express',
-    name: 'Express (SiCepat BEST)',
-    courier: 'SiCepat BEST',
-    eta: 'Estimasi tiba 1–2 hari kerja',
-    price: 32000,
+    id: 'jne',
+    name: 'JNE Reguler',
+    courier: 'JNE',
+    eta: 'Estimasi tiba 2–4 hari kerja',
+    price: 19000,
   },
   {
-    id: 'sameday',
-    name: 'Same Day (GoSend / Grab)',
-    courier: 'GoSend / GrabExpress',
-    eta: 'Tiba hari ini sebelum pukul 21.00',
-    price: 45000,
+    id: 'jnt-cargo',
+    name: 'J&T Cargo',
+    courier: 'J&T Cargo',
+    eta: 'Estimasi tiba 3–5 hari kerja',
+    price: 25000,
+  },
+  {
+    id: 'spx',
+    name: 'SPX Express',
+    courier: 'SPX Express',
+    eta: 'Estimasi tiba 2–3 hari kerja',
+    price: 16000,
   },
 ]
 

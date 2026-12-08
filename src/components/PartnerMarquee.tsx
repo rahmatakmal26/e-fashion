@@ -1,4 +1,4 @@
-import React from 'react'
+﻿import React from 'react'
 import { useLanguage } from '../context/LanguageContext'
 
 interface BrandLogoItem {
@@ -142,151 +142,63 @@ const PAYMENT_LOGOS: BrandLogoItem[] = [
   },
 ]
 
-const COURIER_LOGOS: BrandLogoItem[] = [
-  {
-    id: 'jne',
-    name: 'JNE',
-    renderLogo: () => (
-      <div className="flex items-center gap-2">
-        <svg viewBox="0 0 32 32" className="h-6 w-6 shrink-0" aria-hidden="true">
-          <rect width="32" height="32" rx="8" fill="#002F6C" />
-          <path d="M5 18l8-7h14l-7 7H5z" fill="#E31837" />
-          <path d="M9 22h14l3-3H12l-3 3z" fill="#fff" />
-        </svg>
-        <span className="text-sm font-black italic tracking-wide text-[#002F6C]">
-          JNE
-        </span>
-      </div>
-    ),
-  },
-  {
-    id: 'jnt',
-    name: 'J&T Express',
-    renderLogo: () => (
-      <div className="flex items-center gap-2">
-        <svg viewBox="0 0 32 32" className="h-6 w-6 shrink-0" aria-hidden="true">
-          <rect width="32" height="32" rx="8" fill="#E60012" />
-          <path d="M7 12h18l-2 4H10l-3-4zm3 6h13l-2 4H8l2-4z" fill="#fff" />
-        </svg>
-        <span className="text-sm font-extrabold tracking-tight text-[#E60012]">
-          J&amp;T <span className="font-bold text-slate-700">EXPRESS</span>
-        </span>
-      </div>
-    ),
-  },
-  {
-    id: 'sicepat',
-    name: 'SiCepat',
-    renderLogo: () => (
-      <div className="flex items-center gap-2">
-        <svg viewBox="0 0 32 32" className="h-6 w-6 shrink-0" aria-hidden="true">
-          <rect width="32" height="32" rx="8" fill="#D71920" />
-          <path d="M18 6l-9 11h6l-2 9 10-12h-6l1-8z" fill="#fff" />
-        </svg>
-        <span className="text-sm font-extrabold tracking-tight text-[#D71920]">
-          SiCepat
-        </span>
-      </div>
-    ),
-  },
-  {
-    id: 'gosend',
-    name: 'GoSend',
-    renderLogo: () => (
-      <div className="flex items-center gap-2">
-        <svg viewBox="0 0 32 32" className="h-6 w-6 shrink-0" aria-hidden="true">
-          <rect width="32" height="32" rx="8" fill="#00AA13" />
-          <path
-            d="M16 8l8 4.2v7.6L16 24l-8-4.2v-7.6L16 8z"
-            fill="none"
-            stroke="#fff"
-            strokeWidth="2.2"
-            strokeLinejoin="round"
-          />
-          <path d="M16 16l8-3.8M16 16v8M16 16l-8-3.8" stroke="#fff" strokeWidth="1.8" />
-        </svg>
-        <span className="text-sm font-extrabold tracking-tight text-[#00AA13]">
-          GoSend
-        </span>
-      </div>
-    ),
-  },
-  {
-    id: 'grabexpress',
-    name: 'GrabExpress',
-    renderLogo: () => (
-      <div className="flex items-center gap-2">
-        <svg viewBox="0 0 32 32" className="h-6 w-6 shrink-0" aria-hidden="true">
-          <rect width="32" height="32" rx="8" fill="#00B14F" />
-          <path
-            d="M6 17h13l2-5h4l2 5v4H6v-4z"
-            fill="#fff"
-          />
-          <circle cx="11" cy="22.5" r="2.2" fill="#005A2B" />
-          <circle cx="22.5" cy="22.5" r="2.2" fill="#005A2B" />
-        </svg>
-        <span className="text-sm font-extrabold tracking-tight text-[#00B14F]">
-          Grab<span className="text-slate-800">Express</span>
-        </span>
-      </div>
-    ),
-  },
+const PAYMENT_GROUPS: { id: string; label: string; ids: string[] }[] = [
+  { id: 'qris', label: 'QRIS', ids: ['qris'] },
+  { id: 'ewallet', label: 'E-Wallet', ids: ['gopay', 'ovo', 'dana'] },
+  { id: 'va', label: 'Virtual Account', ids: ['bca', 'mandiri', 'bni', 'bri'] },
 ]
-
-interface MarqueeRowProps {
-  label: string
-  items: BrandLogoItem[]
-  fast?: boolean
-}
-
-function MarqueeRow({ label, items, fast = false }: MarqueeRowProps) {
-  // Repeat each half enough times so even ultrawide screens (2560px) never show a gap
-  const halfSet = [...items, ...items]
-
-  return (
-    <div>
-      <div className="mx-auto mb-3.5 max-w-7xl px-4 text-center sm:px-6">
-        <span className="inline-block text-xs font-extrabold uppercase tracking-widest text-slate-500">
-          {label}
-        </span>
-      </div>
-
-      <div className="marquee-wrapper relative w-full overflow-hidden">
-        {/* Left & Right edge fades */}
-        <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-12 bg-gradient-to-r from-slate-50 to-transparent sm:w-24" />
-        <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-12 bg-gradient-to-l from-slate-50 to-transparent sm:w-24" />
-
-        <div className={`marquee-track ${fast ? 'marquee-track-fast' : ''}`}>
-          {[0, 1].map((copyIdx) => (
-            <div key={copyIdx} className="flex shrink-0 items-center gap-4 pr-4">
-              {halfSet.map((brand, idx) => (
-                <div
-                  key={`${brand.id}-${copyIdx}-${idx}`}
-                  title={brand.name}
-                  className="flex h-14 shrink-0 items-center justify-center rounded-2xl border border-slate-200/90 bg-white px-5 shadow-xs transition hover:border-emerald-300 hover:shadow-md"
-                >
-                  {brand.renderLogo()}
-                </div>
-              ))}
-            </div>
-          ))}
-        </div>
-      </div>
-    </div>
-  )
-}
 
 export default function PartnerMarquee() {
   const { t } = useLanguage()
+  const halfSet = [...PAYMENT_GROUPS, ...PAYMENT_GROUPS, ...PAYMENT_GROUPS]
 
   return (
     <section
       aria-label={t.marquee.ariaLabel}
       className="border-b border-slate-200/80 bg-slate-50/80 py-8"
     >
-      <div className="space-y-7">
-        <MarqueeRow label={t.marquee.paymentTitle} items={PAYMENT_LOGOS} />
-        <MarqueeRow label={t.marquee.shippingTitle} items={COURIER_LOGOS} fast />
+      <div className="mx-auto mb-4 max-w-7xl px-4 text-center sm:px-6">
+        <p className="text-xs font-extrabold uppercase tracking-widest text-slate-500">
+          {t.marquee.paymentTitle}
+        </p>
+      </div>
+
+      <div className="marquee-wrapper relative w-full overflow-hidden">
+        <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-12 bg-gradient-to-r from-slate-50 to-transparent sm:w-24" />
+        <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-12 bg-gradient-to-l from-slate-50 to-transparent sm:w-24" />
+
+        <div className="marquee-track" style={{ animationDuration: '40s' }}>
+          {[0, 1].map((copyIdx) => (
+            <div
+              key={copyIdx}
+              aria-hidden={copyIdx === 1}
+              className="flex shrink-0 items-center gap-4 pr-4"
+            >
+              {halfSet.map((group, idx) => (
+                <div
+                  key={`${group.id}-${copyIdx}-${idx}`}
+                  className="flex h-14 shrink-0 items-center gap-4 rounded-2xl border border-slate-200/90 bg-white px-5 shadow-xs transition hover:border-emerald-300 hover:shadow-md"
+                >
+                  <span className="rounded-lg bg-emerald-50 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-emerald-700">
+                    {group.label}
+                  </span>
+                  <div className="h-5 w-px bg-slate-200" aria-hidden="true" />
+                  <div className="flex items-center gap-4">
+                    {group.ids.map((id) => {
+                      const brand = PAYMENT_LOGOS.find((b) => b.id === id)
+                      if (!brand) return null
+                      return (
+                        <div key={id} title={brand.name}>
+                          {brand.renderLogo()}
+                        </div>
+                      )
+                    })}
+                  </div>
+                </div>
+              ))}
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   )

@@ -15,7 +15,6 @@ import {
   ShoppingBag,
   Sparkles,
   Tag,
-  Truck,
 } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
@@ -50,7 +49,7 @@ const SLIDE_META = [
   },
 ]
 
-const TRUST_ICONS = [ShieldCheck, Truck, Tag, RotateCcw]
+const TRUST_ICONS = [ShieldCheck, Tag, RotateCcw]
 
 const CATEGORY_ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
   Shirt,
@@ -258,7 +257,7 @@ export default function HomePage() {
       </section>
 
       {/* Trust Strip */}
-      <section className="mt-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
+      <section className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-3">
         {t.home.trust.map((item, idx) => {
           const Icon = TRUST_ICONS[idx] || ShieldCheck
           return (

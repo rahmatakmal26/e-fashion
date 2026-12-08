@@ -27,9 +27,8 @@ export const TRANSLATIONS = {
       loginRegister: 'Masuk / Daftar',
     },
     marquee: {
-      ariaLabel: 'Metode Pembayaran dan Partner Pengiriman',
+      ariaLabel: 'Metode Pembayaran Resmi',
       paymentTitle: 'Metode Pembayaran Resmi',
-      shippingTitle: 'Partner Pengiriman Terpercaya',
     },
     footer: {
       brandDesc:
@@ -113,7 +112,6 @@ export const TRANSLATIONS = {
       viewDetail: 'Lihat Detail',
       trust: [
         { title: '100% Produk Original', desc: 'Jaminan resmi dari Official Store' },
-        { title: 'Gratis Ongkir', desc: 'Min. belanja Rp150rb se-Indonesia' },
         { title: 'Pembayaran Lengkap', desc: 'VA Bank, QRIS, E-Wallet & COD' },
         { title: 'Garansi Retur 14 Hari', desc: 'Tukar mudah jika tidak sesuai' },
       ],
@@ -408,9 +406,8 @@ export const TRANSLATIONS = {
       loginRegister: 'Sign In / Register',
     },
     marquee: {
-      ariaLabel: 'Official Payment Methods and Trusted Shipping Partners',
+      ariaLabel: 'Official Payment Methods',
       paymentTitle: 'Official Payment Methods',
-      shippingTitle: 'Trusted Shipping Partners',
     },
     footer: {
       brandDesc:
@@ -494,7 +491,6 @@ export const TRANSLATIONS = {
       viewDetail: 'View Details',
       trust: [
         { title: '100% Authentic Products', desc: 'Verified directly from Official Stores' },
-        { title: 'Free Shipping', desc: 'Min. spend Rp150k nationwide' },
         { title: 'Flexible Payments', desc: 'Bank VA, QRIS, E-Wallet & COD' },
         { title: '14-Day Easy Returns', desc: 'Hassle-free exchange guarantee' },
       ],
@@ -842,6 +838,22 @@ export function getVoucherInfo(
 }
 
 const SHIPPING_EN: Record<string, { name: string; eta: string }> = {
+  jnt: {
+    name: 'J&T Express',
+    eta: 'Estimated arrival 2–3 business days',
+  },
+  jne: {
+    name: 'JNE Regular',
+    eta: 'Estimated arrival 2–4 business days',
+  },
+  'jnt-cargo': {
+    name: 'J&T Cargo',
+    eta: 'Estimated arrival 3–5 business days',
+  },
+  spx: {
+    name: 'SPX Express',
+    eta: 'Estimated arrival 2–3 business days',
+  },
   reguler: {
     name: 'Regular (JNE / J&T)',
     eta: 'Estimated arrival 2–4 business days',

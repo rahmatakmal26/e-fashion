@@ -322,7 +322,7 @@ export default function CheckoutPage() {
               </h2>
             </div>
 
-            <div className="mt-4 grid gap-3 sm:grid-cols-3">
+            <div className="mt-4 grid gap-3 sm:grid-cols-2">
               {SHIPPING_OPTIONS.map((opt) => {
                 const active = selectedShippingId === opt.id
                 const info = getShippingInfo(opt.id, opt.name, opt.eta, lang)
