@@ -194,12 +194,27 @@ function loadState(): PersistedStoreState {
       return def
     }
 
+    const latestImageById = new Map(INITIAL_PRODUCTS.map((p) => [p.id, p.image]))
+
     return {
-      products: parsed.products!,
+      products: parsed.products!.map((p) => ({
+        ...p,
+        image: latestImageById.get(p.id) ?? p.image,
+      })),
       cart: Array.isArray(parsed.cart) ? parsed.cart : def.cart,
       wishlist: Array.isArray(parsed.wishlist) ? parsed.wishlist : def.wishlist,
       addresses: parsed.addresses && parsed.addresses.length > 0 ? parsed.addresses : def.addresses,
-      orders: Array.isArray(parsed.orders) ? parsed.orders : def.orders,
+      orders: Array.isArray(parsed.orders)
+        ? parsed.orders.map((order) => ({
+            ...order,
+            items: Array.isArray(order.items)
+              ? order.items.map((item) => ({
+                  ...item,
+                  image: latestImageById.get(item.productId) ?? item.image,
+                }))
+              : [],
+          }))
+        : def.orders,
       user: parsed.user ? parsed.user : def.user,
       appliedVoucherCode: parsed.appliedVoucherCode ?? '',
     }

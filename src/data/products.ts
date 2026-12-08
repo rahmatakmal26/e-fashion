@@ -72,7 +72,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     reviewCount: 234,
     soldCount: 820,
     freeShipping: true,
-    image: '/images/products/cardigan.svg',
+    image: '/images/products/cardigan.jpg',
     galleryColors: ['#f8fafc', '#fffbeb', '#f1f5f9'],
     description:
       'Cardigan rajut 100% Combed Cotton dengan tekstur rib vertikal yang jatuh rapi dan tidak mudah melar. Cocok sebagai outer harian di ruang AC maupun dipadukan dengan kaos polos atau kemeja linen.',
@@ -117,7 +117,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     reviewCount: 388,
     soldCount: 1620,
     freeShipping: true,
-    image: '/images/products/linen-shirt.svg',
+    image: '/images/products/linen-shirt.jpg',
     galleryColors: ['#f8fafc', '#f5f5f4', '#ecfeff'],
     description:
       'Kemeja lengan panjang berbahan Cotton-Linen blend sejuk yang dirancang khusus untuk iklim tropis Indonesia. Potongan relaxed fit yang rapi untuk tampilan smart-casual ke kantor maupun santai di akhir pekan.',
@@ -161,7 +161,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     reviewCount: 745,
     soldCount: 3840,
     freeShipping: false,
-    image: '/images/products/oversized-tee.svg',
+    image: '/images/products/oversized-tee.jpg',
     galleryColors: ['#f8fafc', '#f1f5f9'],
     description:
       'Kaos boxy oversized dengan bahan Heavyweight Cotton Combed 240gsm yang tebal, berstruktur, dan tidak menerawang. Dilengkapi kerah rib tebal 2.8cm yang kokoh dan tidak mudah bergelombang setelah dicuci.',
@@ -206,7 +206,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     reviewCount: 318,
     soldCount: 1090,
     freeShipping: true,
-    image: '/images/products/denim-jeans.svg',
+    image: '/images/products/denim-jeans.jpg',
     galleryColors: ['#f8fafc', '#eef2ff'],
     description:
       'Celana jeans potongan relaxed straight berbahan Sanforized Selvedge Denim 13.5oz warna deep indigo. Nyaman dipakai harian tanpa kaku berlebih, lengkap dengan hardware tembaga dan red-line selvedge ID di lipatan bawah.',
@@ -250,7 +250,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     reviewCount: 274,
     soldCount: 1240,
     freeShipping: true,
-    image: '/images/products/chino-pants.svg',
+    image: '/images/products/chino-pants.jpg',
     galleryColors: ['#f8fafc', '#fffbeb'],
     description:
       'Celana chino berpotongan ankle tailored dengan detail single pleat yang memberikan siluet rapi namun tetap leluasa bergerak berkat 2% elastane stretch. Pilihan tepat untuk gaya smart-casual ke kantor maupun kafe.',
@@ -339,7 +339,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     reviewCount: 184,
     soldCount: 540,
     freeShipping: true,
-    image: '/images/products/loafers.svg',
+    image: '/images/products/loafers.jpg',
     galleryColors: ['#f8fafc', '#fff7ed'],
     description:
       'Sepatu penny loafers klasik buatan pengrajin Bandung menggunakan Full-Grain Pull-Up Cowhide Leather yang makin lentur mengikuti bentuk kaki. Lapisan dalam full leather breathable dengan sol karet anti selip.',
@@ -426,7 +426,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     reviewCount: 218,
     soldCount: 790,
     freeShipping: true,
-    image: '/images/products/tote-bag.svg',
+    image: '/images/products/tote-bag.jpg',
     galleryColors: ['#f8fafc', '#fffbeb'],
     description:
       'Tote bag berstruktur tegak perpaduan Heavy Cotton Canvas 16oz dan aksen trim Vegan Pebbled Leather warna tan. Dilengkapi penutup resleting penuh, slot laptop 14 inci, dan kantong organizer.',
@@ -469,7 +469,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     reviewCount: 267,
     soldCount: 980,
     freeShipping: true,
-    image: '/images/products/sunglasses.svg',
+    image: '/images/products/sunglasses.jpg',
     galleryColors: ['#f8fafc', '#f1f5f9'],
     description:
       'Kacamata hitam berbingkai Handcrafted Mazzucchelli Acetate dengan engsel logam 5-barrel yang kokoh. Lensa TAC Polarized UV400 efektif meredam silau matahari saat berkendara maupun beraktivitas di luar ruangan.',
@@ -512,7 +512,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     reviewCount: 192,
     soldCount: 1310,
     freeShipping: false,
-    image: '/images/products/cap.svg',
+    image: '/images/products/cap.jpg',
     galleryColors: ['#f8fafc', '#ecfeff'],
     description:
       'Topi dad-cap berbahan Washed Cotton Twill yang lembut dengan siluet low-profile modern. Dilengkapi strap belakang kain senada dengan gesper kuningan anti karat yang dapat disesuaikan untuk semua ukuran kepala.',
