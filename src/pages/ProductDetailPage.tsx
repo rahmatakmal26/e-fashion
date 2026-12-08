@@ -84,7 +84,7 @@ export default function ProductDetailPage() {
   const tints =
     product.galleryColors && product.galleryColors.length > 0
       ? product.galleryColors
-      : ['#f8fafc', '#ecfdf5', '#f1f5f9']
+      : ['#f8fafc', '#ecfeff', '#f1f5f9']
 
   const relatedProducts = products
     .filter((p) => p.id !== product.id && p.category === product.category)

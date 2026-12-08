@@ -132,7 +132,7 @@ export default function HomePage() {
           <path
             d="M -40 390 C 280 250, 500 435, 845 215 C 1005 115, 1125 155, 1240 75"
             fill="none"
-            stroke="#a7f3d0"
+            stroke="#a5f3fc"
             strokeOpacity="0.35"
             strokeWidth="1"
             strokeDasharray="6 6"

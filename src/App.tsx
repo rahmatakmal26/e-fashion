@@ -22,7 +22,7 @@ export default function App() {
       <LanguageProvider>
         <StoreProvider>
           <ScrollToTop />
-          <div className="relative flex min-h-screen flex-col bg-[#F8FAF9] text-slate-900">
+          <div className="relative flex min-h-screen flex-col bg-[#F7FAFB] text-slate-900">
             <ArtisticBackground />
             <Navbar />
             <div className="relative z-10 flex-1">

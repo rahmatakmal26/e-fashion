@@ -20,7 +20,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     soldCount: 1480,
     freeShipping: true,
     image: '/images/products/jacket.jpg',
-    galleryColors: ['#f8fafc', '#ecfdf5', '#f1f5f9'],
+    galleryColors: ['#f8fafc', '#ecfeff', '#f1f5f9'],
     description:
       'Jaket bomber potongan modern berbahan Cotton Twill Canvas premium 280gsm yang lembut namun kokoh. Dilengkapi lapisan dalam breathable cotton, resleting YKK metal anti macet, serta saku dalam tersembunyi untuk smartphone dan dompet.',
     specs: {
@@ -118,7 +118,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     soldCount: 1620,
     freeShipping: true,
     image: '/images/products/linen-shirt.svg',
-    galleryColors: ['#f8fafc', '#f5f5f4', '#ecfdf5'],
+    galleryColors: ['#f8fafc', '#f5f5f4', '#ecfeff'],
     description:
       'Kemeja lengan panjang berbahan Cotton-Linen blend sejuk yang dirancang khusus untuk iklim tropis Indonesia. Potongan relaxed fit yang rapi untuk tampilan smart-casual ke kantor maupun santai di akhir pekan.',
     specs: {
@@ -296,7 +296,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     soldCount: 1540,
     freeShipping: true,
     image: '/images/products/sneakers.jpg',
-    galleryColors: ['#f8fafc', '#ecfdf5', '#f0fdf4'],
+    galleryColors: ['#f8fafc', '#ecfeff', '#f0f9ff'],
     description:
       'Sneakers gaya hidup aktif dengan upper engineered mesh berpori tinggi dan midsole Dual-Density EVA Foam yang super empuk. Mudah dipadukan dengan celana denim, chino, hingga outfit athleisure harian.',
     specs: {
@@ -513,7 +513,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     soldCount: 1310,
     freeShipping: false,
     image: '/images/products/cap.svg',
-    galleryColors: ['#f8fafc', '#ecfdf5'],
+    galleryColors: ['#f8fafc', '#ecfeff'],
     description:
       'Topi dad-cap berbahan Washed Cotton Twill yang lembut dengan siluet low-profile modern. Dilengkapi strap belakang kain senada dengan gesper kuningan anti karat yang dapat disesuaikan untuk semua ukuran kepala.',
     specs: {
